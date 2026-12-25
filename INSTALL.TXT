@@ -1,0 +1,85 @@
+DIALNOTE  Dial Notes for The Major BBS v10             Install Guide  v4.0.1
+==========================================================================
+
+A personal notebook for every caller.  It opens from any prompt: /NOTE to
+write a page, /READ to look something up, /ADD to jot down one line.
+
+WHAT YOU NEED
+- The Major BBS v10 (default folder C:\BBSV10).  Nothing else is installed:
+  no runtimes, no activation code, no trial period.  Setup adds one entry
+  to Windows Settings > Apps, so you can uninstall it there.
+
+OPTION A: INSTALLER (easiest)
+1. Shut the BBS down completely.
+2. Double-click DIALNOTE-v4.0.1-Setup.exe.
+   Windows may say "Windows protected your PC" because the file is new
+   and unsigned: click "More info", then "Run anyway".
+3. Check the folder (C:\BBSV10) and click Install.
+4. Start the BBS.
+
+OPTION B: ZIP
+1. Shut the BBS down completely.
+2. Is a DIALNOTE.MCV in C:\BBSV10?  Delete it.  To keep text edits made in
+   version 4, first copy DIALNOTE.MSG to DIALNOTE\OLD.MSG.
+3. Unzip DIALNOTE-v4.0.1.zip into C:\BBSV10, keeping the folders.
+4. To bring those text edits back, run in C:\BBSV10:
+     DIALNOTE\DIALMRG DIALNOTE\OLD.MSG DIALNOTE.MSG DIALNOTE.MSG
+5. Start the BBS.
+
+ADD IT TO THE MENU TREE (required)
+In the Menu Tree editor add a module page for "DIALNOTE Dial Notes", for
+example in your main menu.  The BBS only loads the module while a menu page
+uses it, and without it the commands do not work either.  If the module is
+missing from the offline editor's pick list, add the page with Menu
+Magician while the BBS is running.
+
+CHECK IT LOADED
+Restart the BBS and look in the Audit Trail for NOTES MODULE LOADED.
+
+UPGRADING FROM DIAL NOTES 1.x
+Install over it.  The first time the BBS starts, DIALNOTE copies the old
+notes from C:\BBSV10\DIALNOTE.DAT to C:\BBSV10\DIALNOTE\DIALNOTE.DAT and
+says NOTES: OLD NOTES COPIED in the Audit Trail.  The old file stays where
+it is.  Commands, keys and the page limit stay as they were set.  Texts
+edited in the old DIALNOTE.MSG do not carry over, because all of them are
+new.  If the notes cannot be copied (disk full, say), the module stays off
+and tries again at the next start, so nobody writes in an empty database.
+
+SET IT UP
+Everything works as it comes: /NOTE, /READ, /ADD, /NOTELIST and /NOTEHELP,
+5 pages for every user with the NORMAL key.  To change that, open the Dial
+Notes page as Sysop and press S.  The manual explains every setting.
+
+GOOD TO KNOW
+Staff (holders of the SYSOP key, unless you set another one) can read,
+change and delete every user's notes.  The help page tells users so, and
+the Audit Trail records each time staff open somebody's notebook page.
+Notes are not encrypted: do not let users keep passwords there.
+
+WHAT GETS INSTALLED
+In C:\BBSV10 (the BBS only looks for modules here):
+    DIALNOTE.DLL  the module
+    DIALNOTE.MDF  module definition
+    DIALNOTE.MSG  texts (the BBS builds DIALNOTE.MCV from it)
+In C:\BBSV10\DIALNOTE (everything else):
+    DIALNOTE.TXT  this guide          DIALNOTE.RLN  release notes
+    DIALMRG.EXE   keeps your text edits on an upgrade
+    DIALUNIN.EXE  uninstaller (installer version only)
+Created by the module:
+    DIALNOTE.DAT  the notes
+The settings are kept in the BBS's own generic database (one record).
+
+BACKUP
+Back up C:\BBSV10\DIALNOTE\DIALNOTE.DAT with the BBS shut down.
+
+TESTING
+Every build walks a simulated BBS through every screen, in ANSI and plain
+text, tests each known fault of version 1.2, and upgrades 1.x data.  It has
+not run on a real board yet.
+
+SOURCES
+MBBS v10 Server Developer's Guide and module SDK; Dial Notes 1.2.
+
+CREDITS
+Dial Notes 1.0 to 1.2 (1996-1997) by Richard Iglar, Dialsoft.
+Version 4 by Marc (Dialsoft) and Claude (Anthropic AI).
