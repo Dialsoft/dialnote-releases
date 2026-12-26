@@ -1,14 +1,14 @@
 {
   "name": "DIALNOTE",
   "description": "A personal notebook for every caller, open from any prompt",
-  "version": "4.0.1",
-  "tag": "DIALNOTE-v4.0.1",
-  "published": "2026-12-25",
-  "setup": "https://github.com/Dialsoft/dialnote-releases/releases/download/DIALNOTE-v4.0.1/DIALNOTE-v4.0.1-Setup.exe",
-  "setup_size": 344103,
-  "zip": "https://github.com/Dialsoft/dialnote-releases/releases/download/DIALNOTE-v4.0.1/DIALNOTE-v4.0.1.zip",
-  "zip_size": 73457,
-  "release": "https://github.com/Dialsoft/dialnote-releases/releases/tag/DIALNOTE-v4.0.1",
+  "version": "4.0.2",
+  "tag": "DIALNOTE-v4.0.2",
+  "published": "2026-12-26",
+  "setup": "https://github.com/Dialsoft/dialnote-releases/releases/download/DIALNOTE-v4.0.2/DIALNOTE-v4.0.2-Setup.exe",
+  "setup_size": 344445,
+  "zip": "https://github.com/Dialsoft/dialnote-releases/releases/download/DIALNOTE-v4.0.2/DIALNOTE-v4.0.2.zip",
+  "zip_size": 73637,
+  "release": "https://github.com/Dialsoft/dialnote-releases/releases/tag/DIALNOTE-v4.0.2",
   "notes": "https://raw.githubusercontent.com/Dialsoft/dialnote-releases/main/RELEASE_NOTES.md",
   "install": "https://raw.githubusercontent.com/Dialsoft/dialnote-releases/main/INSTALL.TXT"
 }
