@@ -1,4 +1,4 @@
-DIALNOTE  Dial Notes for The Major BBS v10             Install Guide  v4.0.1
+DIALNOTE  Dial Notes for The Major BBS v10             Install Guide  v4.0.2
 ==========================================================================
 
 A personal notebook for every caller.  It opens from any prompt: /NOTE to
@@ -11,7 +11,7 @@ WHAT YOU NEED
 
 OPTION A: INSTALLER (easiest)
 1. Shut the BBS down completely.
-2. Double-click DIALNOTE-v4.0.1-Setup.exe.
+2. Double-click DIALNOTE-v4.0.2-Setup.exe.
    Windows may say "Windows protected your PC" because the file is new
    and unsigned: click "More info", then "Run anyway".
 3. Check the folder (C:\BBSV10) and click Install.
@@ -21,7 +21,7 @@ OPTION B: ZIP
 1. Shut the BBS down completely.
 2. Is a DIALNOTE.MCV in C:\BBSV10?  Delete it.  To keep text edits made in
    version 4, first copy DIALNOTE.MSG to DIALNOTE\OLD.MSG.
-3. Unzip DIALNOTE-v4.0.1.zip into C:\BBSV10, keeping the folders.
+3. Unzip DIALNOTE-v4.0.2.zip into C:\BBSV10, keeping the folders.
 4. To bring those text edits back, run in C:\BBSV10:
      DIALNOTE\DIALMRG DIALNOTE\OLD.MSG DIALNOTE.MSG DIALNOTE.MSG
 5. Start the BBS.

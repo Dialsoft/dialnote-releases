@@ -7,6 +7,18 @@
 Newest first. Each `## vX.Y.Z` section becomes a GitHub release (zip + Setup.exe)
 and is shipped inside the package as DIALNOTE\DIALNOTE.RLN.
 
+## v4.0.2 (2026-12-26) The editor opens
+
+> Writing or editing a note no longer locks up the caller
+
+Fixed
+- `/NOTE`, and **E** on the menu page, locked up the channel: the editor never
+  came and no key was taken any more. The BBS locks the keyboard until the
+  editor's screen has been sent, and Dial Notes forgot to send it. 4.0.1 has
+  this fault.
+
+Nothing else has changed. Notes and settings stay as they are.
+
 ## v4.0.1 (2026-12-25) Dial Notes for The Major BBS v10
 
 > The 1997 notebook, written anew. No activation code, no trial period.
